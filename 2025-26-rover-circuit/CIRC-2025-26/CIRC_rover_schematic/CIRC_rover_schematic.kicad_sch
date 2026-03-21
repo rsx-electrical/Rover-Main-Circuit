@@ -2338,6 +2338,26 @@
 		)
 		(uuid "aa62b0bc-ad99-4452-85b6-656b2fe1fa36")
 	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 146.05 148.59 0)
+		(size 81.28 44.45)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c7b0672c-b30f-488c-bd46-a37aac2643cb")
+	)
 	(text_box "Multispec cam POE"
 		(exclude_from_sim no)
 		(at 304.8 102.87 0)
@@ -2357,6 +2377,26 @@
 			(justify left top)
 		)
 		(uuid "f20603d4-188b-4cee-be9f-448c326a1cce")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 199.39 29.21 0)
+		(size 151.13 91.44)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f6f604f1-26f6-4346-8cf0-27d4fc3f9ba1")
 	)
 	(junction
 		(at 261.62 57.15)
