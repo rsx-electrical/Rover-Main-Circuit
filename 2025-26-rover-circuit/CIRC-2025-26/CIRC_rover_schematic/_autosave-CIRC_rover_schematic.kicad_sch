@@ -2180,7 +2180,7 @@
 	)
 	(text "160A"
 		(exclude_from_sim no)
-		(at 142.494 81.788 0)
+		(at 151.892 81.534 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2190,7 +2190,7 @@
 	)
 	(text "500A Contact Rating\n40 ohms Coil Resistance"
 		(exclude_from_sim no)
-		(at 52.578 225.552 0)
+		(at 50.038 228.092 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2207,6 +2207,16 @@
 			)
 		)
 		(uuid "684965d1-b8da-4b4c-bd69-a41c9ad7495f")
+	)
+	(text "160A"
+		(exclude_from_sim no)
+		(at 133.096 81.534 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a0590aa2-17d4-4fb5-a3ea-810f87431e43")
 	)
 	(text "ARM\n40A expected \nmax current"
 		(exclude_from_sim no)
@@ -2237,16 +2247,6 @@
 			)
 		)
 		(uuid "f0d7c12c-1d2c-48cb-8e42-08c051d7171f")
-	)
-	(text "POWER DISTRIBUTION"
-		(exclude_from_sim no)
-		(at 210.82 115.062 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "fbb2f22c-df26-48c5-84db-d5ac99c9dd1c")
 	)
 	(text_box "TPLink\nJetson (2.5A max)"
 		(exclude_from_sim no)
@@ -2501,16 +2501,16 @@
 		(uuid "58044959-59c4-4d55-a5ba-e00ff3b57ad8")
 	)
 	(junction
-		(at 66.04 223.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "753889af-c9bf-4f3c-86d6-52d1e01c852a")
-	)
-	(junction
 		(at 154.94 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ecea902-229e-4a79-9edc-76123db6b2f8")
+	)
+	(junction
+		(at 63.5 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9521a30e-3559-4f81-8267-ea9df850afa0")
 	)
 	(junction
 		(at 154.94 100.33)
@@ -2576,7 +2576,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 172.72) (xy 147.32 172.72)
+			(xy 63.5 172.72) (xy 147.32 172.72)
 		)
 		(stroke
 			(width 0)
@@ -2664,7 +2664,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 223.52) (xy 66.04 233.68)
+			(xy 63.5 223.52) (xy 63.5 233.68)
 		)
 		(stroke
 			(width 0)
@@ -2894,6 +2894,17 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 223.52) (xy 66.04 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "55dffcc4-e633-43e9-8225-5872baa38f51")
+	)
+	(wire
+		(pts
 			(xy 142.24 233.68) (xy 219.71 233.68)
 		)
 		(stroke
@@ -3119,6 +3130,17 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 233.68) (xy 66.04 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "80fa204e-0f8e-42c5-a8d6-d65e86283d3a")
+	)
+	(wire
+		(pts
 			(xy 81.28 105.41) (xy 72.39 105.41)
 		)
 		(stroke
@@ -3184,7 +3206,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 172.72) (xy 66.04 223.52)
+			(xy 63.5 172.72) (xy 63.5 223.52)
 		)
 		(stroke
 			(width 0)
@@ -3747,7 +3769,7 @@
 	)
 	(global_label "BATT+"
 		(shape input)
-		(at 66.04 213.36 0)
+		(at 63.5 213.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3757,7 +3779,7 @@
 		)
 		(uuid "73af4976-c804-431e-8278-c5d11a9867d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.8914 213.36 0)
+			(at 72.3514 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
